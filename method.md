@@ -1,4 +1,4 @@
-### Method
+### method
 
 Defines the method used to turn the sluggable string into a slug. There are three 
 possible options for this configuration:
