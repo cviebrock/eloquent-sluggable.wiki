@@ -40,3 +40,5 @@ This keeps URLs unique.
 
 The **Eloquent-Sluggable** package for Laravel 5 aims to handle all of this for you 
 automatically, with minimal configuration.
+
+
